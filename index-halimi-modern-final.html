@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HALIMI GROUP؛ فروش کردیت، بسته‌های اینترنت و خدمات دیجیتالی">
+  <meta name="theme-color" content="#0b5ed7">
+  <title>HALIMI GROUP | خدمات آنلاین</title>
+  <style>
+    :root{
+      --blue:#1264d8;--blue-dark:#0b2f68;--sky:#eaf3ff;--ink:#17243b;
+      --muted:#63738c;--white:#fff;--line:#e2eaf4;--bg:#f6f9fe;
+      --shadow:0 16px 40px rgba(19,67,130,.10);--radius:22px
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9}
+    a{color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    .topbar{background:#08295d;color:#eaf3ff;font-size:13px;padding:7px 0;text-align:center}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:900;font-size:21px;letter-spacing:.3px;color:var(--blue-dark)}
+    .logo{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;color:white;background:linear-gradient(145deg,#2584ff,#073c96);box-shadow:0 8px 18px #1264d833;font-size:20px}
+    .brand span{color:var(--blue)}
+    nav{display:flex;align-items:center;gap:24px}
+    nav a{text-decoration:none;color:#40516b;font-size:14px;font-weight:700}
+    nav a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:13px;padding:12px 20px;text-decoration:none;font:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:.2s}
+    .btn-primary{background:linear-gradient(135deg,#2381ff,#0754c7);color:white;box-shadow:0 10px 22px #1264d833}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px #1264d844}
+    .btn-light{background:white;color:var(--blue-dark);border:1px solid var(--line)}
+    .hero{position:relative;overflow:hidden;padding:76px 0 68px;background:radial-gradient(circle at 12% 20%,#3d95ff55,transparent 28%),linear-gradient(125deg,#08295d 0%,#0d4ca5 55%,#1678e9 100%);color:white}
+    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff22;border-radius:50%;left:-100px;bottom:-230px;box-shadow:0 0 0 35px #ffffff0a,0 0 0 75px #ffffff08}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#ffffff18;border:1px solid #ffffff35;border-radius:30px;padding:6px 13px;font-size:12px;color:#e4f1ff}
+    .hero h1{font-size:clamp(30px,5vw,52px);line-height:1.45;margin:17px 0 12px;font-weight:900}
+    .hero p{color:#e0edff;max-width:620px;margin:0 0 25px;font-size:16px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero .btn-light{background:#ffffff;color:#10468e;border:0}
+    .hero-card{background:#ffffff15;border:1px solid #ffffff35;border-radius:28px;padding:26px;box-shadow:0 20px 55px #001b4b33;backdrop-filter:blur(8px)}
+    .hero-mark{width:82px;height:82px;border-radius:25px;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:38px;margin-bottom:17px;box-shadow:0 14px 35px #001b4b33}
+    .hero-card h3{margin:0 0 7px;font-size:21px}
+    .hero-card p{font-size:13px;margin:0;color:#e3efff}
+    .quick-stats{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+    .quick-stats span{background:#ffffff17;border:1px solid #ffffff24;border-radius:12px;padding:7px 12px;font-size:12px}
+    main{padding:45px 0 55px}
+    .section{margin:0 0 48px}
+    .section-head{text-align:center;margin-bottom:23px}
+    .section-kicker{color:var(--blue);font-size:12px;font-weight:900}
+    .section-head h2{color:var(--blue-dark);font-size:clamp(22px,3vw,30px);margin:4px 0}
+    .section-head p{color:var(--muted);font-size:14px;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:21px;box-shadow:0 6px 20px #123e7608;transition:.2s}
+    .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c5dcfb}
+    .icon{width:52px;height:52px;border-radius:17px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:13px}
+    .card h3{color:var(--blue-dark);font-size:17px;margin:0 0 5px}
+    .card p{color:var(--muted);font-size:13px;margin:0}
+    .price{margin-top:12px;color:var(--blue);font-size:12px;font-weight:800}
+    .service-grid{grid-template-columns:repeat(4,1fr)}
+    .service-card{padding:23px}
+    .order-wrap{display:grid;grid-template-columns:.72fr 1.28fr;gap:20px;align-items:stretch}
+    .order-aside{background:linear-gradient(155deg,#0b2f68,#1264d8);color:white;border-radius:var(--radius);padding:27px}
+    .order-aside h3{font-size:23px;margin:0 0 10px}
+    .order-aside p{font-size:13px;color:#e1edff}
+    .order-aside ul{padding-right:19px;color:#eaf3ff;font-size:13px}
+    .order-panel{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:var(--shadow)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{display:block;font-size:13px;font-weight:800;color:#33445e;margin-bottom:6px}
+    input,select,textarea{width:100%;border:1px solid #d6e0ed;border-radius:12px;padding:12px 13px;font:inherit;font-size:13px;color:var(--ink);background:#fbfdff;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:#6aa8f7;box-shadow:0 0 0 3px #1264d817}
+    .full{grid-column:1/-1}
+    .hint,.notice{font-size:11px;color:var(--muted)}
+    .notice{background:#eff6ff;border:1px solid #d8e9ff;border-radius:12px;padding:11px 13px;margin-top:14px;line-height:1.8}
+    .submit-row{text-align:center;margin-top:17px}
+    .contact{background:#eaf3ff;border:1px solid #d7e8ff;border-radius:var(--radius);padding:27px;text-align:center}
+    .contact h2{color:var(--blue-dark);margin:0 0 5px}
+    .contact p{color:var(--muted);font-size:14px;margin:0 0 15px}
+    .contact-number{display:block;color:var(--blue-dark);font-weight:900;margin-bottom:14px;direction:ltr}
+    footer{background:#071f49;color:#d9e8ff;text-align:center;padding:22px 10px;font-size:12px}
+    footer strong{color:white}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-card{max-width:440px}.grid,.service-grid{grid-template-columns:repeat(2,1fr)}.order-wrap{grid-template-columns:1fr}}
+    @media(max-width:560px){.nav{padding:12px 0;flex-wrap:wrap;justify-content:center}.brand{font-size:19px}nav{width:100%;justify-content:center;gap:18px}nav a{font-size:12px}.nav>.btn{display:none}.hero{padding:48px 0}.hero h1{font-size:31px}.hero p{font-size:14px}.grid,.service-grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:15px;border-radius:17px}.card h3{font-size:14px}.card p{font-size:12px}.icon{width:44px;height:44px;font-size:21px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.order-panel,.order-aside{padding:19px}main{padding-top:32px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">خدمات آنلاین، سریع و مطمئن — همراه شما در هر زمان</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#"><span class="logo">H</span><span>HALIMI <span>GROUP</span></span></a>
+      <nav>
+        <a href="#services">خدمات</a>
+        <a href="#networks">شبکه‌ها</a>
+        <a href="#order">ثبت سفارش</a>
+        <a href="#contact">تماس</a>
+      </nav>
+      <a class="btn btn-primary" href="#order">ثبت سفارش <span>←</span></a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">✦ خوش آمدید به هلیمی گروپ</span>
+        <h1>خدمات آنلاین،<br>سریع و آسان</h1>
+        <p>فروش کردیت و بسته‌های اینترنت، یوسی پابجی و بازی‌های آنلاین، خدمات شبکه‌های اجتماعی، حواله‌جات داخلی و خدمات دیجیتالی؛ همه در یک‌جا.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#order">ثبت سفارش آنلاین</a>
+          <a class="btn btn-primary" style="background:#ffffff20;border:1px solid #ffffff55;box-shadow:none" href="https://wa.me/93744075869">تماس در واتساپ</a>
+        </div>
+        <div class="quick-stats"><span>📱 ۵ شبکه مخابراتی</span><span>🎮 بازی‌های آنلاین</span><span>💸 حواله داخلی</span><span>⚡ سفارش آسان</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-mark">H</div>
+        <h3>HALIMI GROUP</h3>
+        <p>همراه مطمئن شما برای خدمات و پرداخت‌های آنلاین.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section" id="networks">
+      <div class="section-head"><span class="section-kicker">شبکه‌های مخابراتی</span><h2>کردیت و بسته‌های اینترنت</h2><p>شبکه مورد نظر خود را انتخاب کنید و سفارش دهید.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">📱</div><h3>افغان بیسیم</h3><p>شارژ کردیت و بسته اینترنت</p><div class="price">قیمت هنگام سفارش تأیید می‌شود</div></article>
+        <article class="card"><div class="icon">📶</div><h3>روشن</h3><p>شارژ کردیت و بسته اینترنت</p><div class="price">قیمت هنگام سفارش تأیید می‌شود</div></article>
+        <article class="card"><div class="icon">🌐</div><h3>اتصالات</h3><p>شارژ کردیت و بسته اینترنت</p><div class="price">قیمت هنگام سفارش تأیید می‌شود</div></article>
+        <article class="card"><div class="icon">📡</div><h3>سلام</h3><p>شارژ کردیت و بسته اینترنت</p><div class="price">قیمت هنگام سفارش تأیید می‌شود</div></article>
+      <article class="card"><div class="icon">📲</div><h3>اتوما</h3><p>شارژ کردیت و بسته اینترنت</p><div class="price">قیمت هنگام سفارش تأیید می‌شود</div></article>
+        <article class="card"><div class="icon">💳</div><h3>ای‌اند‌منی</h3><p>خدمات و بسته‌های شبکه</p><div class="price">قیمت هنگام سفارش تأیید می‌شود</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-head"><span class="section-kicker">خدمات ما</span><h2>راهکارهای دیجیتالی در یک‌جا</h2><p>خدمت مورد نیاز خود را انتخاب کنید.</p></div>
+      <div class="grid service-grid">
+        <article class="card service-card"><div class="icon">🌐</div><h3>فروش کردیت و انترنت</h3><p>شارژ سیم‌کارت و بسته‌های اینترنت.</p></article>
+        <article class="card service-card"><div class="icon">💻</div><h3>خدمات دیجیتالی</h3><p>انجام خدمات آنلاین و دیجیتالی.</p></article>
+        <article class="card service-card"><div class="icon">⭐</div><h3>اشتراک برنامه‌ها</h3><p>خرید اشتراک برنامه‌ها و سرویس‌های دیجیتالی.</p></article>
+        <article class="card service-card"><div class="icon">💳</div><h3>پرداخت‌های اینترنتی</h3><p>پرداخت‌های آنلاینِ پشتیبانی‌شده.</p></article>
+        <article class="card service-card"><div class="icon">🎮</div><h3>یوسی پابجی و بازی‌ها</h3><p>فروش یوسی پابجی و شارژ سایر بازی‌های آنلاین.</p></article>
+        <article class="card service-card"><div class="icon">❤️</div><h3>فالور و لایک</h3><p>خدمات افزایش فالور و لایک تیک‌تاک، واتساپ، فیسبوک و تلگرام.</p></article>
+        <article class="card service-card"><div class="icon">💸</div><h3>حواله‌جات داخلی</h3><p>اجرای حواله پول به تمام نقاط افغانستان.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="order">
+      <div class="section-head"><span class="section-kicker">سفارش آنلاین</span><h2>ثبت سفارش آسان</h2><p>معلومات خود را وارد کنید تا درخواست شما در واتساپ آماده شود.</p></div>
+      <div class="order-wrap">
+        <aside class="order-aside">
+          <h3>چطور سفارش بدهم؟</h3>
+          <p>فرم را خانه‌پری کنید و دکمه فرستادن سفارش را بزنید. جزئیات سفارش در واتساپ برای ما فرستاده می‌شود.</p>
+          <ul><li>خدمت مورد نظر را انتخاب کنید.</li><li>شماره و مبلغ را دقیق بنویسید.</li><li>قیمت نهایی پیش از پرداخت هماهنگ می‌شود.</li></ul>
+        </aside>
+        <div class="order-panel">
+          <form id="orderForm">
+            <div class="form-grid">
+              <div><label for="customer">نام شما</label><input id="customer" required placeholder="نام مشتری"></div>
+              <div><label for="phone">شماره تماس مشتری</label><input id="phone" required inputmode="tel" placeholder="07xxxxxxxx"></div>
+              <div><label for="service">نوع خدمت</label><select id="service" required><option value="">انتخاب کنید</option><option>کردیت</option><option>بسته اینترنت</option><option>خدمات دیجیتالی</option><option>خرید اشتراک برنامه</option><option>پرداخت اینترنتی</option><option>یوسی پابجی / بازی آنلاین</option><option>فالور و لایک شبکه‌های اجتماعی</option><option>حواله داخلی افغانستان</option></select></div>
+              <div><label for="network">شبکه / برنامه</label><select id="network"><option>افغان بیسیم</option><option>روشن</option><option>اتصالات</option><option>اتوما</option><option>ای‌اند‌منی</option><option>سلام</option><option>سایر / توضیحات</option></select></div>
+              <div><label for="target">شماره یا حساب مقصد (در صورت نیاز)</label><input id="target" placeholder="شماره سیم‌کارت یا شناسه"></div>
+              <div><label for="amount">مبلغ یا بسته مورد نظر</label><input id="amount" required placeholder="مثلاً ۱۰۰ افغانی یا بسته ۵GB"></div>
+              <div><label for="payment">روش پرداخت</label><select id="payment"><option>هماهنگی با فروشگاه</option><option>انتقال بانکی</option><option>حساب پی</option><option>اتوما پی</option><option>روش دیگر</option></select></div>
+              <div><label for="receipt">رسید پرداخت (اختیاری)</label><input id="receipt" type="file" accept="image/*,.pdf"><div class="hint">رسید را پس از بازشدن واتساپ خودتان ضمیمه کنید.</div></div>
+              <div class="full"><label for="details">توضیحات اضافی</label><textarea id="details" rows="3" placeholder="جزئیات سفارش..."></textarea></div>
+            </div>
+            <div class="notice"><strong>روش‌های پرداخت:</strong> حساب پی و اتوما پی — شماره حساب: <bdi>0744075869</bdi>. قیمت نهایی و موجودی پیش از پرداخت با شما هماهنگ می‌شود. این فرم پرداخت خودکار انجام نمی‌دهد؛ سفارش در واتساپ برای فروشگاه فرستاده می‌شود.</div>
+            <div class="submit-row"><button class="btn btn-primary" type="submit">فرستادن سفارش به واتساپ ←</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>با HALIMI GROUP در تماس باشید</h2>
+      <p>برای پرسش، پیگیری و ثبت سفارش از راه واتساپ با ما ارتباط بگیرید.</p>
+      <span class="contact-number">0707175869</span>
+      <span class="contact-number">0770796772</span>
+      <p>ایمیل: <a href="mailto:safiullahhalimi2024@gmail.com">safiullahhalimi2024@gmail.com</a></p>
+      <p>شماره حساب پی و اتوما پی: <bdi>0744075869</bdi></p>
+      <a class="btn btn-primary" href="https://wa.me/93707175869">گفت‌وگو در واتساپ</a>
+      <a class="btn btn-light" href="tel:0770796772">تماس با شماره دوم</a>
+    </section>
+  </main>
+
+  <footer>© <strong>HALIMI GROUP</strong> — تمامی حقوق محفوظ است.</footer>
+  <script>
+    document.getElementById('orderForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const val=id=>document.getElementById(id).value.trim();
+      const msg=[
+        'سلام، می‌خواهم از Halimi Group سفارش بدهم.',
+        'نام: '+val('customer'),
+        'شماره تماس: '+val('phone'),
+        'نوع خدمت: '+val('service'),
+        'شبکه / برنامه: '+val('network'),
+        'شماره یا حساب مقصد: '+(val('target')||'ذکر نشده'),
+        'مبلغ / بسته: '+val('amount'),
+        'روش پرداخت: '+val('payment'),
+        'توضیحات: '+(val('details')||'ندارد'),
+        'رسید پرداخت: '+(document.getElementById('receipt').files.length?'آماده ضمیمه‌کردن در واتساپ':'ضمیمه نشده')
+      ].join('\n');
+      window.open('https://wa.me/93744075869?text='+encodeURIComponent(msg),'_blank');
+    });
+  </script>
+</body>
+</html>
